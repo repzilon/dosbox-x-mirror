@@ -1061,9 +1061,9 @@ void DOS_Shell::Prepare(void) {
 					shown_welcome = true;
 				}
 			}
-			else if((CurMode->type == M_TEXT || IS_PC98_ARCH) && ANSI_SYS_installed()) {
-				WriteOut("\033[2J");
-			}
+			//else if((CurMode->type == M_TEXT || IS_PC98_ARCH) && ANSI_SYS_installed()) {
+			//	WriteOut("\033[2J");
+			//}
 			const char * extra = section->data.c_str();
 			if (extra&&!control->opt_securemode&&!control->SecureMode()&&!control->opt_noconfig) {
 				std::string vstr;
